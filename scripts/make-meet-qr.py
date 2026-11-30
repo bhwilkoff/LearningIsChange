@@ -38,7 +38,7 @@ CONTACT = {
     "linkedin": "https://www.linkedin.com/in/bhwilkoff/",
     "github": "https://github.com/bhwilkoff",
     "bluesky": "https://bsky.app/profile/laserdiscleftist.bsky.social",
-    "note": ("Apps: Archive Watch, Ear Drama, Bsky Dreams, Tidbits Trivia "
+    "note": ("Apps: Archive Watch, Ear Drama, Bsky Dreams, Tidbits Trivia, CentMemo "
              "- learningischange.com/portfolio/apps/ | "
              "Human Shaped - humanshaped.org"),
 }
