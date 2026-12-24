@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated": "2026-12-23T13:46:25.741Z",
+  "generated": "2026-12-24T13:52:23.615Z",
   "generator": "LearningIsChange Database Generator v1.0",
   "site": {
     "name": "Learning is Change",
@@ -17,7 +17,7 @@
       "earliest": "2005-04-20T12:00:00Z",
       "latest": "2026-09-17T12:00:00Z"
     },
-    "last_modified": "2026-12-23T13:46:25.741Z"
+    "last_modified": "2026-12-24T13:52:23.615Z"
   },
   "shards": {
     "posts": {
